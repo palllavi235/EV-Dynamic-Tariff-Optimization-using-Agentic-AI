@@ -1,0 +1,10 @@
+Agent,Metric,Value,Baseline / Before,After / Interpreted As
+Demand Prediction,RMSE,5.0769290430558645,,Lower is better
+Demand Prediction,MAE,1.2965929581149598,,Lower is better
+Demand Prediction,R2,0.993429328207128,,Higher is better
+Tariff Pricing,Revenue Gain %,-0.8551335305901597,2025419.748493453,2008099.7050888906
+Tariff Pricing,Charger Utilization Rate,0.5886261692510529,0.5893607697701022,0.5886261692510529
+Tariff Pricing,Off-Peak Uplift %,1.7404861027818384,787696.018186069,801405.7579147634
+Monitoring,Waiting Time Reduction %,8.546690268597187,71.91812674337515,65.77150720364172
+Monitoring,Customer Response Rate %,0.17102670611803397,135027.98323289686,135258.9171449577
+Monitoring,Pricing Efficiency Score,14.850961895933047,15.0,Rs. per kWh delivered

@@ -1,0 +1,24 @@
+{
+  "model_type": "Linear Regression",
+  "rmse": 5.0769290430558645,
+  "mae": 1.2965929581149598,
+  "r2": 0.993429328207128,
+  "training_date": "2026-06-07T12:10:53",
+  "feature_set": [
+    "hour",
+    "weekday",
+    "month",
+    "is_weekend",
+    "count",
+    "fast_count",
+    "slow_count",
+    "CBD",
+    "dynamic_pricing",
+    "area",
+    "lag_1_volume",
+    "lag_6_volume",
+    "rolling_6_volume",
+    "rolling_24_volume"
+  ],
+  "notes": "Leakage-safe demand forecasting model using calendar, station, charger count, and historical lag features."
+}

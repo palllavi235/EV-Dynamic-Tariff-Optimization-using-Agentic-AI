@@ -1,0 +1,5 @@
+Learning Signal,Result
+Prediction error stored,"MAE, RMSE, R2, and feedback error table updated"
+Queue response monitored,8.55% waiting proxy reduction
+Customer response monitored,0.17% elasticity-adjusted energy response
+Next pricing action,Keep the current rule thresholds and continue monitoring post-pricing outcomes.
